@@ -8,14 +8,12 @@
   <a href="https://mirai-web-mauve.vercel.app"><img src="https://img.shields.io/badge/Portafolio-14B8A6?style=for-the-badge&logo=astro&logoColor=white" alt="Portafolio"></a>
 </div>
 
+
 <p align="center">
-  <a href="https://mirai-web-mauve.vercel.app">
-    <picture>
-      <source srcset="assets/readme-intro.webp" type="image/webp">
-      <img src="assets/readme-intro.gif" alt="38 agentes de IA arman la página y forman mi rostro y la marca MIRAI" width="720">
-    </picture>
-  </a>
-  <br><sub>La intro de <a href="https://mirai-web-mauve.vercel.app">mi web</a>: agentes que construyen la página y forman mi rostro.</sub>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sJonathan15/sJonathan15/output/tarjeta-oscuro.svg">
+    <img src="https://raw.githubusercontent.com/sJonathan15/sJonathan15/output/tarjeta.svg" width="100%" alt="Tarjeta holográfica con mi foto y mis datos de GitHub">
+  </picture>
 </p>
 
 ---
@@ -31,10 +29,14 @@ y **aplicaciones web completas**, desde el modelo hasta el despliegue en producc
 - 🐳 Despliegues con Docker y Traefik en VPS
 - 🌱 Abierto a trabajo remoto en desarrollo de IA o web
 
+
 ### 🛠️ Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,fastapi,django,react,ts,js,threejs,nodejs,astro,postgres,sqlite,docker,linux,git&perline=8&theme=light" alt="Stack">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,pytorch,tensorflow,fastapi,django,react,ts,js,threejs,nodejs,astro,postgres,sqlite,docker,linux,git&perline=8&theme=dark">
+    <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,fastapi,django,react,ts,js,threejs,nodejs,astro,postgres,sqlite,docker,linux,git&perline=8&theme=light" alt="Python, PyTorch, TensorFlow, FastAPI, Django, React, TypeScript, JavaScript, Three.js, Node.js, Astro, PostgreSQL, SQLite, Docker, Linux, Git">
+  </picture>
 </p>
 
 ### 📌 Proyectos
@@ -47,16 +49,13 @@ y **aplicaciones web completas**, desde el modelo hasta el despliegue en producc
 | [SUMAK LOG](https://sumaklog.indoamericatech.com) | Hackathon Expo Clean Ecuador 2026 — reto de logística | Web · Docker |
 | Vistazo / GazeScope | Eye tracking con webcam común: mapas de calor y análisis | MediaPipe · React · FastAPI |
 
-### 🛰️ Mi GitHub en vivo
 
-<sub>Se actualiza solo cada día con mi actividad real. Hecho a mano, sin servicios externos.</sub>
+---
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sJonathan15/sJonathan15/output/tarjeta-oscuro.svg">
-    <img src="https://raw.githubusercontent.com/sJonathan15/sJonathan15/output/tarjeta.svg" width="100%" alt="Tarjeta holográfica con mi foto y mis datos de GitHub">
-  </picture>
-</p>
+### 🛰️ Mi actividad en vivo
+
+<sub>Se regenera sola cada día con mi actividad real en GitHub.</sub>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sJonathan15/sJonathan15/output/radar-oscuro.svg">
@@ -79,11 +78,10 @@ y **aplicaciones web completas**, desde el modelo hasta el despliegue en producc
     <img src="https://raw.githubusercontent.com/sJonathan15/sJonathan15/output/acuario.svg" width="100%" alt="Acuario: cada repositorio público es un pez">
   </picture>
 </p>
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sJonathan15/sJonathan15/output/github-snake-dark.svg">
-    <img alt="Serpiente de contribuciones" src="https://raw.githubusercontent.com/sJonathan15/sJonathan15/output/github-snake.svg" width="100%">
+    <img src="https://raw.githubusercontent.com/sJonathan15/sJonathan15/output/github-snake.svg" width="100%" alt="Serpiente comiéndose mis contribuciones">
   </picture>
 </p>
 
