@@ -12,7 +12,7 @@
   <a href="https://mirai-web-mauve.vercel.app">
     <picture>
       <source srcset="assets/readme-intro.webp" type="image/webp">
-      <img src="assets/readme-intro.gif" alt="38 agentes de IA arman la página y forman mi rostro y la marca MIRAI 未来" width="720">
+      <img src="assets/readme-intro.gif" alt="38 agentes de IA arman la página y forman mi rostro y la marca MIRAI" width="720">
     </picture>
   </a>
   <br><sub>La intro de <a href="https://mirai-web-mauve.vercel.app">mi web</a>: agentes que construyen la página y forman mi rostro.</sub>
@@ -47,10 +47,37 @@ y **aplicaciones web completas**, desde el modelo hasta el despliegue en producc
 | [SUMAK LOG](https://sumaklog.indoamericatech.com) | Hackathon Expo Clean Ecuador 2026 — reto de logística | Web · Docker |
 | Vistazo / GazeScope | Eye tracking con webcam común: mapas de calor y análisis | MediaPipe · React · FastAPI |
 
-### 📊 Actividad
+### 🛰️ Mi GitHub en vivo
+
+<sub>Se actualiza solo cada día con mi actividad real. Hecho a mano, sin servicios externos.</sub>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=sJonathan15&hide_border=true&background=00000000&ring=0EA5E9&fire=14B8A6&currStreakNum=0EA5E9&sideNums=0EA5E9&currStreakLabel=0077B6&sideLabels=0077B6&dates=64748B&locale=es" alt="Racha de contribuciones" height="165">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sJonathan15/sJonathan15/output/tarjeta-oscuro.svg">
+    <img src="https://raw.githubusercontent.com/sJonathan15/sJonathan15/output/tarjeta.svg" width="100%" alt="Tarjeta holográfica con mi foto y mis datos de GitHub">
+  </picture>
+</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sJonathan15/sJonathan15/output/radar-oscuro.svg">
+    <img src="https://raw.githubusercontent.com/sJonathan15/sJonathan15/output/radar.svg" width="49%" alt="Radar de lenguajes de mis repos públicos">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sJonathan15/sJonathan15/output/mascota-oscuro.svg">
+    <img src="https://raw.githubusercontent.com/sJonathan15/sJonathan15/output/mascota.svg" width="49%" alt="Mi mascota pixel-art, que evoluciona con mis commits">
+  </picture>
+</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sJonathan15/sJonathan15/output/ciudad-oscuro.svg">
+    <img src="https://raw.githubusercontent.com/sJonathan15/sJonathan15/output/ciudad.svg" width="100%" alt="Ciudad 3D de mis contribuciones del último año">
+  </picture>
+</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sJonathan15/sJonathan15/output/acuario-oscuro.svg">
+    <img src="https://raw.githubusercontent.com/sJonathan15/sJonathan15/output/acuario.svg" width="100%" alt="Acuario: cada repositorio público es un pez">
+  </picture>
 </p>
 
 <p align="center">
